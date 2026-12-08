@@ -1,0 +1,89 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
+
+// Wellness Ranch palette (matches the Canva deck)
+$cream:  #F5F0DC;
+$sand:   #EDE3CC;
+$rust:   #8B4A2B;
+$forest: #23402A;
+$bark:   #6B4E37;
+$ink:    #3B2A20;
+$sage:   #5E7A4A;
+
+$body-bg: $cream;
+$body-color: $ink;
+$link-color: $rust;
+$font-family-sans-serif: "Lora", Georgia, serif;
+$presentation-heading-font: "Libre Baskerville", Georgia, serif;
+$presentation-heading-color: $rust;
+$presentation-font-size-root: 28px;
+$code-block-font-size: 0.55em;
+
+/*-- scss:rules --*/
+// Star ornament before every slide title, like the Canva deck
+.reveal h2::before { content: "✷ "; color: $rust; font-size: .8em; }
+
+// Title slide: cream card framed in bark brown, on a forest-green background
+.reveal #title-slide {
+  background: $cream; border: 14px solid $bark; border-radius: 26px; padding: 50px 40px;
+  .title { color: $rust; font-size: 1.7em; }
+  .subtitle { color: $bark; font-style: italic; }
+  .quarto-title-author-name, .quarto-title-affiliation, .date { color: $rust; }
+}
+
+// Section divider slides
+.reveal .section-slide h1 { color: $cream; }
+
+// Quotes
+.reveal blockquote {
+  background: $sand; border-left: 6px solid $rust; box-shadow: none;
+  font-style: italic; font-size: .8em; width: 95%; padding: .5em .8em;
+}
+
+// 4-step progress tracker (green = done, brown = next/upcoming)
+.reveal .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: .2em 0 .5em; }
+.reveal .step {
+  background: $bark; color: #fff; border-radius: 10px; padding: .4em .6em;
+  font-family: "Libre Baskerville", serif; font-size: .5em; font-weight: 700; line-height: 1.3;
+  span { display: block; font-weight: 400; }
+}
+.reveal .step.done { background: $forest; }
+
+// Cards, grids and callouts
+.reveal .card {
+  background: $sand; border-radius: 12px; padding: .5em .75em; font-size: .62em; height: 100%;
+  box-shadow: 6px 6px 0 rgba(107, 78, 55, .18);
+  h3 { font-size: 1.15em; margin: 0 0 .3em; color: $rust; }
+}
+.reveal .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.reveal .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.reveal .note-box { background: $sand; border-left: 6px solid $rust; padding: .4em .7em; font-size: .7em; margin-top: .4em; }
+.reveal .tools { background: $forest; color: #fff; border-radius: 10px; padding: .35em .7em; font-size: .55em; display: inline-block; margin-top: .4em; }
+.reveal .subtle { color: $bark; font-style: italic; font-size: .7em; }
+
+// SWOT grid
+.reveal .swot {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: .52em;
+  > div { border-radius: 12px; padding: .45em .8em; }
+  h3 { font-size: 1.3em; margin: 0 0 .2em; }
+  .s { background: #DCE5D0; } .w { background: #F1DCCB; }
+  .o { background: #E4EBD8; } .t { background: #EBD6CF; }
+}
+
+// Big KPI numbers
+.reveal .big-number { display: block; font-family: "Libre Baskerville", serif; font-size: 1.6em; font-weight: 700; color: $rust; line-height: 1.05; }
+.reveal .kpi-label { font-size: .5em; text-transform: uppercase; letter-spacing: .05em; color: $bark; }
+
+// Tables
+.reveal table { font-size: .52em; }
+.reveal table th { background: $forest; color: #fff; }
+.reveal table td { border-bottom: 1px solid #D8CBAE; }
+
+// Tabs
+.reveal .panel-tabset .nav-link.active { color: $rust; border-bottom: 3px solid $rust; }
+.reveal .panel-tabset { font-size: .7em; }
+
+// Footer, slide number, progress bar
+.reveal .footer { color: $bark; font-size: .45em; }
+.reveal .slide-number { background: transparent; color: $bark; }
+.reveal .progress { color: $rust; }

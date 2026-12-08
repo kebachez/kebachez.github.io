@@ -1,0 +1,577 @@
+---
+title: "Culminating Experience Project for Wellness Ranch"
+subtitle: "Digital Marketing, Analytics & Donor Growth Strategy"
+author: "CEP Group 4: Kevin B. · Alexa B. · Ron S. · Brian V."
+institute: "Faculty Mentor: Dr. Sonya Zhang · MS Digital Marketing · Cal Poly Pomona"
+date: "November 30, 2026"
+description: "RevealJS presentation of CEP Group 4's culminating experience project for Wellness Ranch Equine Assisted Therapy: SEO, GA4 measurement, Google Ad Grants and donor outreach."
+format:
+  revealjs:
+    theme: [default, slides.scss]
+    width: 1280
+    height: 720
+    slide-number: c/t
+    footer: "Wellness Ranch · CEP Group 4 · Cal Poly Pomona"
+    transition: fade
+    preview-links: auto
+    chalkboard: true
+    menu: true
+    hash-type: number
+    # logo: images/wellness-ranch-logo.png
+    title-slide-attributes:
+      data-background-color: "#23402A"
+execute:
+  echo: false
+---
+
+## Client Background
+
+::: {.columns}
+::: {.column width="56%"}
+**Wellness Ranch Equine Assisted Therapy**<br>
+Rancho Cucamonga, CA · Nonprofit · Director: Angelica Manzo
+
+> "Bring individual healing and empowerment to our clients through the transformative use of equine assisted therapy and community activities that promote mental wellness and learning."
+
+[**Who they serve:** children and adults through individual, couples and group sessions, mainly in underserved Inland Empire communities.]{style="font-size:.75em"}
+:::
+::: {.column width="44%"}
+::: card
+### What they offer
+- Trauma-informed, equine-assisted therapy
+- Wellness education & community outreach
+- Internships for emerging mental health professionals
+- Insurance & sliding-scale options
+:::
+
+::: {.note-box .fragment}
+**Top priority:** increase donations, which offset the cost of accessible, sliding-scale care.
+:::
+:::
+:::
+
+## Introduction: The Problem {.smaller}
+
+[Strong mission, but there's still room for improvement on the digital side.]{.subtle}
+
+::: {.incremental}
+1. **Visibility:** technical SEO issues, keyword gaps and weak local search make it hard to show up when people in the Inland Empire search for therapy.
+2. **Incomplete measurement:** we set up GA4 in October and it's collecting data, but conversion tracking is incomplete.
+3. **Untapped resources:** Wellness Ranch is approved for Google Ad Grants (up to $10K/month in free search ads), but campaigns, landing pages and tracking still need to be built before the Spring 2027 launch.
+4. **Donor outreach:** over 100 people are waiting for services, but fundraising is weak. The main GoFundMe has raised **$805 of an $80,000 goal**, and only **26 of 3,923 page views (0.66%)** reached the donation pages.
+:::
+
+::: {.note-box .fragment}
+**Core problem:** Wellness Ranch's website, conversion tracking and search presence aren't yet set up to grow donations and reach more people.
+:::
+
+## Project Objectives vs. Action Objectives {.smaller}
+
+| Project Objective (PO) | Action Objective (AO) |
+|---|---|
+| **PO1:** Implement priority website and SEO improvements | **AO1. SEO Implementation & Performance:** prioritize and implement high-impact SEO fixes, document each change, and measure visibility before and after |
+| **PO2:** Strengthen analytics & performance measurement | **AO2. Analytics & Conversion Measurement:** establish and validate a shared measurement framework for engagement, inquiries and donation activity across SEO, Ad Grants and outreach |
+| **PO3:** Launch and optimize a Google Ad Grants campaign | **AO3. Ad Grants Campaign Development & Optimization:** build and launch campaigns on the approved account, then test ads and donation pages to reach a 5%+ CTR and more conversions |
+| **PO4:** Strengthen donor outreach and evaluate marketing outcomes | **AO4. Content Marketing & Donor Outreach:** run a donor campaign on one channel and measure engagement, clicks and donations with AO2's framework |
+| **PO5:** Develop a sustainable digital marketing strategy | **All AOs:** findings from AO1–AO4 combine into the final roadmap and recommendations |
+
+## Significance of the Project
+
+::: grid3
+::: {.card .fragment}
+### Access to care
+Better visibility helps Inland Empire residents facing provider shortages find mental health support.
+:::
+::: {.card .fragment}
+### Proof of impact
+GA4 tracking plus donation-platform records show which efforts drive inquiries and donations.
+:::
+::: {.card .fragment}
+### Doing more with less
+Ad Grants gives a small nonprofit search advertising without the ad spend.
+:::
+::: {.card .fragment}
+### Continuity
+Builds directly on the Spring 2026 SEM class's work, moving from recommendations to results.
+:::
+::: {.card .fragment}
+### Sustainability
+Everything is built so their team can maintain it after the capstone.
+:::
+::: {.card .fragment}
+### More donations
+Clear donation paths and tracking help raise funds that keep care affordable.
+:::
+:::
+
+## Overall Marketing Plan
+
+::: note-box
+**Primary goal:** increase Wellness Ranch's completed donations and strengthen its fundraising capacity.
+:::
+
+::: {.panel-tabset}
+### Priority Audiences
+- Prospective clients and families seeking mental-health or equine-assisted therapy
+- Donors and community supporters
+- Professional referral partners
+
+### Channel Strategy
+- **Website:** central source for services, trust information, contact and donation actions
+- **SEO & local search:** reach people actively searching for services in the Inland Empire
+- **Social media & email:** awareness, education, community engagement and relationships
+- **Community referrals:** schools, healthcare providers, counselors and local organizations
+- **Google Ad Grants:** reach high-intent searchers once eligibility and tracking are confirmed
+
+### Desired Actions
+- Donation
+- Contact or appointment inquiry
+- Referral or partnership inquiry
+- Volunteer or internship interest
+:::
+
+## Current Digital Marketing Practices {.smaller}
+
+[A website-centered presence with room to grow.]{.subtle}
+
+| Area | Current state | Linked AO |
+|---|---|---|
+| **Brand & website** | Compassionate, trauma-informed brand. The Wix site is the main hub, with 21 thin pages, 3 missing meta descriptions and 1 broken link | AO1 |
+| **Search & local** | Organic search and Google Business Profile, but local presence is underdeveloped. No paid search yet; Ad Grants approved, campaigns launch Spring 2027 | AO1, AO3 |
+| **Analytics** | GA4 collecting data since Oct 8, 2026. Page, engagement and lead events are recording. Forms and donations finish off-site, so completed gifts aren't visible in GA4 | AO2 |
+| **Resources** | Very active on Instagram and TikTok. Organic social and organic search each bring ~35% of sessions. Link tagging isn't set up yet; email isn't a confirmed channel | AO4, All |
+
+## Industry Analysis
+
+[A large, fragmented industry, with a small equine-assisted niche inside it.]{.subtle}
+
+::: {.columns}
+::: {.column width="50%"}
+::: card
+### Broader mental health industry
+- Full U.S. market: **~$118B**
+- ~24,700 facilities run by ~14,500 companies
+- Outpatient clinics: **~$40.8B** (2026)
+- Psychologists, social workers & counselors: ~$37.2B
+- No single company holds more than 5% of the market
+:::
+:::
+::: {.column width="50%"}
+::: card
+### Equine-assisted niche
+PATH Intl., the main accrediting body, reports:
+
+- **721** member centers
+- **4,426+** credentialed professionals
+- A specialized market shaped largely by small local providers
+:::
+:::
+:::
+
+::: {.note-box .fragment}
+**Why this matters:** the real competition is small local nonprofits, not big brands, so **local SEO is key**.
+:::
+
+## Customer Analysis {.smaller}
+
+[Four audiences, four different paths to action.]{.subtle}
+
+| Segment | What they want | Key decision factors | Key action (KPI) | Priority |
+|---|---|---|---|---|
+| Prospective adult clients | Mental health support, equine therapy | Cost, qualifications, accessibility | Appointment inquiries | High |
+| Parents & families | The right services for a family member | Safety, eligibility, affordability | Contact submissions | High |
+| **Donors & supporters** | Support the mission | Trust, transparency, impact | **Completed donations** (verified via donation platform) | **Highest** |
+| Referral partners | Referrals, collaboration, internships | Credibility, service details | Referral partners | Moderate |
+
+::: {.note-box .fragment}
+Each audience needs its own page, ad and call to action.
+:::
+
+## SWOT Analysis
+
+::: swot
+::: s
+### Strengths
+- Distinctive equine-assisted therapy model
+- Trauma-informed, mission-centered services
+- Local focus in the Inland Empire
+- Insurance and sliding-scale options
+:::
+::: w
+### Weaknesses
+- Small team with limited marketing capacity
+- Donation and conversion tracking need validation
+- Pricing and service details need clearer communication
+- Ad Grants approved but campaigns not yet launched
+:::
+::: o
+### Opportunities
+- Launch Google Ad Grants campaigns
+- Improve SEO and local search visibility
+- Clearer service pages and calls to action
+- Separate donation intent from completed donations
+:::
+::: t
+### Threats
+- Competition from other therapy and wellness providers
+- Limited traffic may delay reliable analysis
+- External donation platforms limit GA4 visibility
+- Changes to Google policies, algorithms or access
+:::
+:::
+
+## Frameworks from Past Research
+
+::: grid2
+::: {.card .fragment}
+### SEO Framework → AO1
+Technical, on-page, off-page and local SEO explain search visibility and website performance.
+:::
+::: {.card .fragment}
+### Customer Journey & Performance Measurement → AO2
+Tracks how visitors arrive, engage and act, and ties each KPI to an organizational goal.
+:::
+::: {.card .fragment}
+### TOE Framework → AO3
+Evaluates technological, organizational and environmental readiness for Google Ad Grants.
+:::
+::: {.card .fragment}
+### Donor Motivation & Storytelling → AO4
+Research on giving (need, ask, impact), storytelling and nonprofit social media explains why people give and what gets them to act.
+:::
+:::
+
+## AO1: SEO Prioritization, Implementation & Evaluation
+
+[Mixed-method, single-case approach. Steps 1 and 2 are complete; fixes and evaluation come next.]{.subtle}
+
+```{=html}
+<div class="steps">
+  <div class="step done">1 – Baseline Audit<span>✓ Complete</span></div>
+  <div class="step done">2 – Prioritization Matrix<span>✓ Complete</span></div>
+  <div class="step">3 – Implement Fixes<span>Next</span></div>
+  <div class="step">4 – Evaluate<span>Upcoming</span></div>
+</div>
+```
+
+::: {.panel-tabset}
+### 1 · Audit
+- GA4 + Search Console (Sep 1 – Nov 28): **969 clicks, 4.36% CTR**
+- Semrush site audit (Nov 29): **88% Site Health, 49 warnings**
+- Backlink audit flagged an October spam surge
+- Reviewed live Wix pages and contact details
+
+### 2 · Prioritize
+- Logged **19 issues** in a Google Sheet
+- Scored each 1–5 on importance, opportunity and severity
+- Ranked them with effort, fix and status
+- Top issue: **duplicate Donate pages** (14 of 15)
+
+### 3 · Fix
+- Start with high-score, low-effort fixes
+- Add "Rancho Cucamonga" to titles and meta descriptions
+- Fix duplicate pages, typos and headings
+- Log each change and its date in the matrix
+
+### 4 · Evaluate
+- Re-pull Search Console and Semrush monthly
+- Compare clicks, CTR, rankings and Site Health to the baseline
+- Track growth in non-branded searches
+- Recommend the next round of fixes
+:::
+
+[**Tools:** Semrush, GA4 with Search Console, Wix and a change log]{.tools}
+
+## AO2: Analytics & Conversion Measurement
+
+[Quantitative, descriptive approach. Step 1 is complete; event validation is under way.]{.subtle}
+
+```{=html}
+<div class="steps">
+  <div class="step done">1 – Configuration Audit<span>✓ Complete</span></div>
+  <div class="step done">2 – Event Validation<span>In progress</span></div>
+  <div class="step">3 – Shared Rules & Baseline<span>Next</span></div>
+  <div class="step">4 – Compare & Report<span>Spring–Summer 2027</span></div>
+</div>
+```
+
+::: {.panel-tabset}
+### 1 · Audit
+- Set up GA4 in October; tested with Realtime, DebugView and Tag Assistant
+- Confirmed page_view, engagement and generate_lead events fire
+- Found the gap: forms (JotForm) and donations (GoFundMe) finish off-site
+
+### 2 · Validate
+- `generate_lead` fired **43 times**, but GA4 shows only **16 key events**
+- Only 1 `form_submit` and 1 `donate_click` recorded
+- Testing whether `generate_lead` fires only after a successful submission
+- Privacy check: no personal or health info sent to GA4
+
+### 3 · Rules & Baseline
+- Publish UTM rules (e.g., `2026-12_givingtuesday`) for AO3 and AO4
+- Separate paid (AO3) from organic (AO1) traffic
+- Lock the Fall baseline: Oct 8 to the day before AO1's first fix
+
+### 4 · Report
+- Compare equal-length periods before and after each change
+- Report every rate with its raw count; describe associations, not causes
+- Hand off a Looker Studio dashboard and measurement guide
+
+### Measures
+| Measure | Level | Status |
+|---|---|---|
+| Page views & engagement | Diagnostic | ✅ Verified |
+| Contact form (`generate_lead`) | Secondary outcome | 🟡 Partially verified |
+| Donation-link clicks | Intermediate | ⏳ Not yet validated |
+| Completed donations | Primary outcome | ❌ Not measurable in GA4 |
+:::
+
+[**Tools:** GA4 (DebugView, Realtime), Tag Assistant, BigQuery, Search Console, JotForm and GoFundMe records]{.tools}
+
+## AO3: Google Ad Grants Campaign Development
+
+[Readiness assessment, then campaign development and descriptive post-launch analysis.]{.subtle}
+
+```{=html}
+<div class="steps">
+  <div class="step done">1 – Readiness Assessment<span>✓ Complete</span></div>
+  <div class="step done">2 – Readiness Matrix<span>In progress</span></div>
+  <div class="step">3 – Campaign Development & Launch<span>Next</span></div>
+  <div class="step">4 – Measurement & Optimization<span>Upcoming</span></div>
+</div>
+```
+
+::: {.panel-tabset}
+### 1 · Readiness
+- Confirm approved account access, ownership and compliance
+- Audit Wix landing pages, mobile usability and calls to action
+- Validate GA4 tracking for inquiries and donation actions
+
+### 2 · Matrix
+- Apply the Technology–Organization–Environment (TOE) framework
+- Rate each item: Ready, Partially Ready, Not Ready or Unable to Verify
+- Document evidence, gaps and corrective actions
+
+### 3 · Build & Launch
+- Research keywords, search intent and geographic targets
+- Build ad groups, ad copy, negative keywords and landing pages
+- Launch after tracking, ownership and compliance checks
+
+### 4 · Optimize
+- Track impressions, clicks, CTR, search terms and conversions
+- Compare keywords, ads, landing pages and time periods
+- Log changes; report directional results when data are limited
+:::
+
+[**Tools:** Google Ads, GA4, Search Console, Wix, client interview and readiness matrix]{.tools}
+
+## AO4: Content Marketing & Donor Outreach
+
+[The interview and audit are complete; the content library is in progress and the Giving Tuesday pilot ran Dec 1.]{.subtle}
+
+```{=html}
+<div class="steps">
+  <div class="step done">1 – Interview & Content Audit<span>✓ Complete</span></div>
+  <div class="step done">2 – Donor Content Library<span>In progress</span></div>
+  <div class="step">3 – Giving Tuesday Pilot<span>Dec 1</span></div>
+  <div class="step">4 – Launch & Evaluate<span>Spring 2027</span></div>
+</div>
+```
+
+::: {.panel-tabset}
+### 1 · Audit
+- Confirm channels, email list, donation platform and approved stories
+- Audit existing donor posts and donation-page calls to action
+- Code posts by need, ask and impact; record baseline engagement
+
+### 2 · Content
+- Build need → ask → impact content using narrative storytelling
+- Apply the information–community–action framework
+- Map content to the donor decision journey
+
+### 3 · Pilot
+- Test story-based vs. informational content
+- Track UTM-tagged traffic to the donation page
+- Compare donation-link clicks with verified donations
+
+### 4 · Evaluate
+- Launch the campaign and donation landing page (with AO1 & AO3)
+- Track drop-off: reach → engagement → click → donation page → gift
+- Report which content drives completed gifts
+
+### Measures
+| Measure | Level | Data source |
+|---|---|---|
+| Existing posts coded by need / ask / impact | Baseline | Content audit |
+| Reach, engagement, link clicks | Awareness & engagement | Instagram / email analytics |
+| Donation-page visits from campaign links | Click-through | GA4 (UTM-tagged) |
+| Completed gifts vs. donation-link clicks | Conversion | Zeffy / GoFundMe records |
+:::
+
+## AO4 Progress: Client-Approved Donor Campaign {.smaller}
+
+::: {.columns}
+::: {.column width="52%"}
+::: card
+### Client story
+*"Finding Hope Through the Healing Power of Horses"*: a young client builds trust, confidence and emotional regulation through a connection with a healing horse. Shared anonymously with the client's approval, following our privacy protocol.
+:::
+
+::: card
+### Campaign
+**Channel:** email, supported by Instagram · **Moment:** Giving Tuesday (Dec 1, 2026)<br>
+**Structure:** Need → Impact → Ask · **Tracking:** UTM-tagged links (AO2 conventions)<br>
+**Measured:** clicks, donation-page visits, verified donations
+:::
+:::
+::: {.column width="48%"}
+::: {.grid2 style="font-size:.9em"}
+::: {.fragment}
+[100+]{.big-number}[people awaiting services]{.kpi-label}
+:::
+::: {.fragment}
+[1,200+]{.big-number}[therapeutic sessions]{.kpi-label}
+:::
+::: {.fragment}
+[+40%]{.big-number}[individual clients served]{.kpi-label}
+:::
+::: {.fragment}
+[+50%]{.big-number}[group participation]{.kpi-label}
+:::
+:::
+
+[**Who we serve:** children as young as 4, adolescents, adults, seniors, veterans, first responders and individuals with developmental disabilities. **100% reported client satisfaction.**]{style="font-size:.75em"}
+:::
+:::
+
+## GA4 Data: Objectives & Sample
+
+::: {.columns}
+::: {.column width="34%"}
+[1,882]{.big-number}[sessions]{.kpi-label}
+
+[1,480]{.big-number}[users]{.kpi-label}
+
+[66.8%]{.big-number}[engagement rate]{.kpi-label}
+
+[76%]{.big-number}[mobile]{.kpi-label}
+:::
+::: {.column width="66%"}
+```{r}
+#| fig-width: 8
+#| fig-height: 4.3
+#| fig-alt: "Bar chart of key-event rate by channel: Organic Search 1.04%, Direct 0.41%, Organic Social 0.30%"
+library(ggplot2)
+
+channels <- data.frame(
+  channel = c("Organic Search", "Organic Social", "Direct"),
+  share   = c(36, 35, 26),     # % of sessions
+  avg_sec = c(66, 33, 42),     # avg. engagement time (s)
+  ke_rate = c(1.04, 0.30, 0.41) # key-event rate (%)
+)
+
+ggplot(channels, aes(reorder(channel, ke_rate), ke_rate, fill = channel)) +
+  geom_col(width = .6) +
+  geom_text(aes(label = paste0(ke_rate, "%  ·  ", share, "% of sessions  ·  ", avg_sec, "s")),
+            hjust = -0.05, size = 4.3, colour = "#3B2A20") +
+  scale_fill_manual(values = c("Organic Search" = "#23402A",
+                               "Organic Social" = "#8B4A2B",
+                               "Direct" = "#6B4E37"), guide = "none") +
+  coord_flip() + expand_limits(y = 2.3) +
+  labs(title = "Organic Search converts best",
+       subtitle = "Key-event rate by channel · GA4, Oct 8 – Nov 29, 2026",
+       x = NULL, y = "Key-event rate (%)") +
+  theme_minimal(base_size = 15) +
+  theme(plot.background  = element_rect(fill = "#F5F0DC", colour = NA),
+        panel.background = element_rect(fill = "#F5F0DC", colour = NA),
+        panel.grid.major.y = element_blank(), panel.grid.minor = element_blank(),
+        plot.title = element_text(face = "bold", colour = "#8B4A2B"))
+```
+:::
+:::
+
+::: {.note-box .fragment}
+**Donations are the #1 goal, but donation pages got only 0.66% of page views (26 of 3,923).** GA4 data is a census of all recorded sessions, not a probability sample.
+:::
+
+## GA4 Data: Wrangling & Measures
+
+::: {.columns}
+::: {.column width="50%"}
+::: card
+### Data wrangling
+1. ✅ Export GA4 reports + BigQuery events
+2. ⏳ Clean in R: names, dates and URLs
+3. ⏳ Flag team test traffic
+4. ⏳ Classify events: engagement → intermediate → outcome
+5. ⏳ Join JotForm & donation-platform records
+:::
+:::
+::: {.column width="50%"}
+::: card
+### Measures
+- **Outcome:** verified donations (primary), validated inquiries (secondary)
+- **Intermediate:** donation-link clicks, form starts, phone clicks
+- **Engagement:** engaged sessions, engagement rate, time
+- **Dimensions:** channel, landing page, device, period
+:::
+:::
+:::
+
+## Digital Performance & Secondary Research Data {.smaller}
+
+| Data source | Measures | Classification |
+|---|---|---|
+| Google Analytics 4 | Traffic, engagement, key events, conversions | Secondary |
+| Google Search Console | Search clicks, impressions, CTR, position | Secondary |
+| Google Ads | Impressions, clicks, CTR, conversions | Secondary |
+| Wix / donation platform | Form submissions, donation clicks, confirmed donations | Secondary |
+| Semrush site & backlink audit | Site Health, issues, referring domains | Secondary |
+| Social media / email analytics | Reach, engagement, link clicks, CTR | Secondary |
+| Content audit & client interview | Post coding, approved stories, channel status | **Primary** |
+| Previous CPP reports & industry research | SEO findings, industry trends, benchmarks | Secondary |
+
+## References {.smaller .scrollable}
+
+- Wellness Ranch Equine Assisted Therapy. (2026). *About Wellness Ranch.* <https://www.wellnessranchtherapy.org/about-wellnessranch>
+- Wellness Ranch Equine Assisted Therapy. (2026). *Our services.* <https://www.wellnessranchtherapy.org/our-mental-health-services>
+- Google. (2026). *Google Ad Grants: Search ads for nonprofits at no cost.* <https://support.google.com/google-ads/answer/57772>
+- Kovalenko, A., & Kuzmenko, Y. (2020). Online marketing impact on micro-enterprises: An insight through visibility in search engines. *Management & Marketing: Challenges for the Knowledge Society, 15*(1), 38–58. <https://doi.org/10.2478/mmcks-2020-0003>
+- Li, K., Shen, C., Lin, M., & Lin, Z. (2026). Paid search marketing vs. search engine optimization: Analytical models of search marketing based on search engine quality. *Journal of the Association for Information Systems, 27*(1), 297–343. <https://doi.org/10.17705/1jais.00961>
+- Suntrayuth, S., & Novák, M. (2015). Analysis of information and communication technology adoption on organizational financial viability: Nonprofit organization perspectives. *The International Journal of Interdisciplinary Organizational Studies, 10*(3), 17–34.
+- Vollrath, M. D., & Villegas, S. G. (2022). Avoiding digital marketing analytics myopia: Revisiting the customer decision journey as a strategic marketing framework. *Journal of Marketing Analytics, 10*, 106–113. <https://doi.org/10.1057/s41270-020-00098-0>
+
+## Appendices {.smaller}
+
+| Appendix | Supporting material | Purpose |
+|---|---|---|
+| A | CEP Group 4 GitHub repository | Project report and supporting research |
+| B | GA4 Tracking QA Report | Event and conversion tracking validation |
+| C | Construct & Measurement Table | Research constructs, variables and measurement methods |
+| D | Research & Methodology | Supporting analytical methods and research materials |
+
+# Thank You {background-color="#23402A" .section-slide}
+
+[Questions and Discussion]{style="color:#EDE3CC; font-size:1.2em"}
+
+[Wellness Ranch Equine Assisted Therapy · Rancho Cucamonga, California · [wellnessranchtherapy.org](https://www.wellnessranchtherapy.org)]{style="color:#F5F0DC; font-size:.7em"}
+
+## Appendix: How This Deck Was Built {.smaller}
+
+Originally designed in Canva, then **rebuilt as a Quarto RevealJS deck** by Kevin Bachez. The styling comes from a custom SCSS theme that recreates the Canva palette and typography:
+
+```{.scss code-line-numbers="|1-3|5-7|9-11"}
+$cream:  #F5F0DC;   // slide background
+$rust:   #8B4A2B;   // headings & accents
+$forest: #23402A;   // completed steps, title background
+
+$presentation-heading-font: "Libre Baskerville", Georgia, serif;
+$font-family-sans-serif: "Lora", Georgia, serif;
+.reveal h2::before { content: "✷ "; color: $rust; }
+
+.reveal .step      { background: $bark; }   // upcoming step
+.reveal .step.done { background: $forest; } // completed step
+.reveal .card      { box-shadow: 6px 6px 0 rgba(107,78,55,.18); }
+```
+
+Features: live R/ggplot2 chart · tabsets · fragments · speaker view (**S**) · chalkboard (**C**) · slide menu (**M**) · overview (**Esc**)

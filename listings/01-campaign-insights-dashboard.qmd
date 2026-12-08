@@ -1,28 +1,44 @@
 ---
-title: "Campaign Insights Dashboard"
-image: "https://placehold.co/600x400?text=Campaign+Dashboard"
-categories: [Dashboarding, Marketing Analytics, Data Visualization, Performance Metrics, Customer Insights]
-index: 1
+title: "Wellness Ranch: GA4 Tracking & KPI Dashboard"
+description: "Implementing GA4 event tracking and a KPI dashboard to measure donations and therapy inquiries for a nonprofit."
+image: "https://placehold.co/600x400/1F3A5F/FFFFFF?text=GA4+%26+KPI+Dashboard"
+categories: [GA4, Conversion Tracking, Looker Studio, Nonprofit]
+index: 3
 ---
 
-#### **Overview**  
-This project involved building a dashboard to track and visualize marketing campaign performance. Metrics like click-through rate, conversion rate, and ROI were tracked across channels using R and Tableau.
+*Wellness Ranch Equine Assisted Therapy · August 2026 – Summer 2027*
+
+#### **Overview**
+Wellness Ranch is a nonprofit that offers equine-assisted therapy. Its leadership needed to know whether the website was actually helping people **find the ranch, donate and request therapy services**. Until now, nobody could answer that with data. I am implementing and validating **GA4 event tracking** for lead generation and conversions, and building a **KPI dashboard** so the team can track performance every month.
+
+#### **Business Questions**
+1. Which website pages receive the highest engagement?
+2. Which traffic sources bring the most visitors?
+3. How often do visitors click "Donate" or submit an inquiry form?
+4. What changes could increase website conversions?
+
+#### **Approach**
+- Defined key events: inquiry form submissions, donate-button clicks, phone and email clicks
+- Set up and tested tracking in GA4 (and Google Tag Manager)
+- Built a Looker Studio dashboard for sessions, engagement rate, top pages, traffic sources and conversion rate
+- Will analyze trends over time and recommend improvements to leadership
+
+<!-- ADD later: a dashboard screenshot and 2–3 key findings -->
 
 ::: {.columns}
 ::: {.column width="50%"}
-#### **Learning Outcomes**  
-- Visualize and monitor key marketing metrics.  
-- Analyze performance trends across multiple campaigns.  
-- Identify high- and low-performing segments.  
-- Communicate insights through interactive visuals.  
-- Develop data-informed recommendations.
+#### **Learning Outcomes**
+- Translate a nonprofit's goals into measurable KPIs
+- Implement and validate GA4 event tracking
+- Monitor performance through a live dashboard
+- Communicate insights to non-technical leadership
 :::
 ::: {.column width="50%"}
-#### **Key Skills Gained**  
-- Dashboard development  
-- Campaign analytics  
-- Data wrangling in R  
-- Tableau or R Shiny visualization  
-- Performance measurement
+#### **Key Skills**
+- Google Analytics 4 (GA4)
+- Google Tag Manager
+- Looker Studio dashboards
+- Conversion measurement
+- KPI development
 :::
 :::

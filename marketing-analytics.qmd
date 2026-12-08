@@ -1,22 +1,23 @@
 ---
 title: "Marketing Analytics"
-listing: 
+description: "Marketing analytics projects by Kevin Bachez: GA4 event tracking, KPI dashboards, conversion measurement and survey research using R, SQL, Tableau and Looker Studio."
+listing:
   contents: listings
   type: grid
   categories: true
-  sort: 
+  sort:
     - "index desc"
 ---
 
-Below are selected projects that highlight my experience applying marketing analytics to real-world challenges. These projects reflect my ability to combine statistical tools, campaign data, and strategic thinking to inform decisions and drive results.
+Below are projects where I turn marketing data into decisions. Whether I'm setting up GA4 tracking, building a KPI dashboard or designing a survey, I start with a **business question**, measure the right things, and end with a **recommendation someone can act on**.
 
-Whether developing dashboards, analyzing campaign performance, or uncovering insights through SEO and web analytics, each project is rooted in turning complex marketing data into clear, actionable strategies.
+## What You'll Find
 
-## What You’ll Find
+- **Web Analytics & Conversion Tracking:** GA4 event tracking and conversion measurement
+- **Dashboards & Data Visualization:** KPI monitoring in Looker Studio and Tableau
+- **Consumer Research:** survey design and analysis in Qualtrics
+- **Reproducible Reporting:** analysis in R and Quarto
 
-- **Campaign Performance Analysis:** Evaluating the effectiveness of digital marketing efforts using data.
-- **Data Visualization:** Turning raw datasets into intuitive dashboards and reports.
-- **Marketing Mix & Attribution:** Exploring how different channels contribute to success.
-- **Customer & Market Insights:** Using analytics to better understand user behavior and optimize experiences.
+*Click any card to read the full project.*
 
 ---

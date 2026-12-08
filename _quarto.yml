@@ -13,6 +13,8 @@ website:
         href: strategic-marketing.qmd
       - text: "Résumé"
         href: resume.qmd
+      - text: "Wellness Ranch Project"
+        href: presentation.qmd
 
 
 format:

@@ -1,28 +1,39 @@
 ---
-title: "SEO Benchmarking Analysis"
-image: "https://placehold.co/600x400?text=SEO+Analysis"
-categories: [SEO, Competitive Analysis, Keyword Research, Digital Strategy, Search Rankings]
+title: "Customer Analytics & Market Research"
+description: "Designing Qualtrics surveys and analytical frameworks to turn consumer data into marketing recommendations."
+image: "https://placehold.co/600x400/2E7D6B/FFFFFF?text=Consumer+Research"
+categories: [Survey Research, Qualtrics, Consumer Behavior]
 index: 2
 ---
 
-#### **Overview**  
-This project compared SEO performance across competitors, highlighting keyword gaps, backlink profiles, and content effectiveness. Insights were used to guide an improved content and SEO strategy.
+*Cal Poly Pomona · 2026*
+
+#### **Overview**
+This project explored how consumers engage with brands and make purchasing decisions. I designed survey instruments in **Qualtrics**, developed the research questions and measures, and built a framework for turning the survey results into marketing recommendations.
+
+<!-- ADD: 1–2 sentences on the specific topic/brand/product you studied -->
+
+#### **Approach**
+- Developed research questions and hypotheses about consumer behavior
+- Designed survey measures for engagement and purchasing decisions in Qualtrics
+- Built an analytical framework connecting responses to marketing strategy
+- Reported the findings in structured reports with clear recommendations
+
+<!-- ADD later: a key chart or finding from the survey -->
 
 ::: {.columns}
 ::: {.column width="50%"}
-#### **Learning Outcomes**  
-- Identify keyword opportunities through competitive research.  
-- Track and compare domain authority and page rankings.  
-- Recommend on-page SEO improvements.  
-- Design a data-driven SEO content strategy.  
-- Visualize competitor positioning.
+#### **Learning Outcomes**
+- Design valid survey instruments
+- Translate business problems into research questions
+- Link consumer insights to marketing strategy
+- Communicate findings in structured reports
 :::
 ::: {.column width="50%"}
-#### **Key Skills Gained**  
-- Keyword research  
-- Web scraping & data cleaning  
-- SEO analysis tools  
-- Data storytelling  
-- Strategy development
+#### **Key Skills**
+- Qualtrics
+- Survey design & measurement
+- Consumer behavior analysis
+- Research reporting
 :::
 :::

@@ -1,28 +1,34 @@
 ---
-title: "Customer Segmentation Using Clustering"
-image: "https://placehold.co/600x400?text=Customer+Segmentation"
-categories: [Customer Insights, Segmentation, Machine Learning, Clustering, Marketing Strategy]
-index: 3
+title: "Portfolio Website Traffic Analysis"
+description: "Using GA4 and R to analyze who visits this portfolio, where they come from and which pages they engage with."
+image: "https://placehold.co/600x400/6B7A8F/FFFFFF?text=Website+Traffic+Analysis"
+categories: [GA4, R, Web Analytics]
+index: 1
 ---
 
-#### **Overview**  
-In this analysis, customer data was segmented using clustering algorithms to identify meaningful groups. These segments informed targeting strategies and personalization efforts.
+*Personal project · Fall 2026*
+
+#### **Overview**
+I treat my own portfolio like a client's website. Using **GA4** data collected through Google Tag Manager, I analyze how many people visit, which channels bring them, and which projects they engage with. The analysis is done in **R** and published as a reproducible Quarto report.
+
+#### **Business Questions**
+1. How many visitors access my portfolio?
+2. Which pages receive the most views?
+3. Which traffic sources bring the most visitors?
+4. How does engagement change over time?
 
 ::: {.columns}
 ::: {.column width="50%"}
-#### **Learning Outcomes**  
-- Clean and prepare customer-level data.  
-- Apply clustering techniques to group similar customers.  
-- Interpret clusters to define marketing personas.  
-- Recommend tailored messaging strategies.  
-- Support targeted campaign development.
+#### **Learning Outcomes**
+- Set up tracking on a live website
+- Analyze GA4 exports in R
+- Build reproducible reports with Quarto
 :::
 ::: {.column width="50%"}
-#### **Key Skills Gained**  
-- K-means clustering  
-- Data preprocessing  
-- Customer profiling  
-- Market segmentation strategy  
-- R or Python for machine learning
+#### **Key Skills**
+- GA4 & Google Tag Manager
+- R (dplyr, ggplot2)
+- Data visualization
+- Quarto
 :::
 :::
