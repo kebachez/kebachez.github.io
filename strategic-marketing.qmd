@@ -1,60 +1,111 @@
 ---
-title: "Strategic Marketing"
+title: "Digital Marketing"
+description: "Digital marketing projects by Kevin Bachez: SEO audit, Google Ad Grants strategy, and social media campaigns that grew audiences for nonprofit and university clients."
 ---
 
-Below are selected projects that showcase my work in strategic marketing, campaign development, and brand management. These examples highlight how I apply leadership, data-informed decision making, and creative direction to drive marketing success.
+Below are selected projects from my work in **SEO, paid search strategy and social media marketing**. Each one starts with a real organization's goal, whether more donors, more students reached or more customers, and shows how I used digital channels to move it.
 
-## [Project Title 1: Strategic Campaign Planning]
-
-In this project, I led the development of a comprehensive marketing campaign for **[product, service, or initiative]**. From audience segmentation to messaging strategy, I managed the full lifecycle of the campaign, aligning it with business objectives and measurable KPIs.
-
-**Skills Demonstrated:**
-
-- **Marketing Strategy:** Defined objectives and tactics for maximum impact.
-- **Team Coordination:** Oversaw collaboration across creative, data, and channel teams.
-- **Performance Tracking:** Implemented real-time metrics and post-campaign analysis.
-- **Brand Positioning:** Ensured consistency across all touchpoints.
-
----
-
-## [Project Title 2: Brand Audit & Positioning]
-
-This initiative involved conducting a full brand audit for **[organization or brand]**, evaluating its current market perception, competitive landscape, and customer engagement. I synthesized insights into a refreshed brand strategy and visual identity recommendations.
-
-**Skills Demonstrated:**
-
-- **Brand Analysis:** Audited messaging, tone, and visual identity.
-- **Competitive Benchmarking:** Evaluated brand positioning within the market.
-- **Strategic Communication:** Developed new value propositions and storytelling elements.
-- **Stakeholder Presentation:** Delivered recommendations to senior leadership.
+::: {.columns}
+::: {.column width="25%"}
+**4** projects
+:::
+::: {.column width="25%"}
+**126K+** views generated
+:::
+::: {.column width="25%"}
+**4K+** interactions
+:::
+::: {.column width="25%"}
+**3** nonprofit / campus clients
+:::
+:::
 
 ---
 
-## [Project Title 3: Product Launch Go-to-Market Plan]
+## Project 1: Wellness Ranch: SEO Audit & Optimization Plan
 
-For the release of **[new product/service]**, I created a go-to-market (GTM) strategy from scratch. This included customer journey mapping, channel mix planning, and launch timeline coordination.
+*Wellness Ranch Equine Assisted Therapy · August 2026 – Present*
+
+Wellness Ranch is a nonprofit that provides equine-assisted therapy. Families, veterans and donors searching online have trouble finding it, and with almost no paid budget, organic search is its most cost-effective growth channel. I am auditing the website's SEO and user engagement to recommend improvements in **digital visibility, donor outreach and conversion**.
+
+**What the audit covers:**
+
+- **Technical SEO:** indexing, page speed (Core Web Vitals), mobile usability, sitemap
+- **On-page SEO:** title tags, meta descriptions, headings, image alt text
+- **Keyword gaps:** what people search for, such as "equine therapy for veterans" or "horse therapy for kids," compared with which pages exist
+- **Local SEO:** Google Business Profile completeness and reviews
 
 **Skills Demonstrated:**
 
-- **Go-to-Market Strategy:** Developed a clear launch roadmap aligned with buyer needs.
-- **Integrated Marketing:** Orchestrated email, paid ads, social, and on-site promotions.
-- **Budget Management:** Allocated resources efficiently across tactics.
-- **Launch Optimization:** Tracked performance and refined tactics in real time.
-
-Below is an embedded demonstration of the interactive report:
-
-
-<iframe src="data/TRI SEO Comparison.html" width="100%" height="600px" style="border: none;"></iframe>
+- **SEO Analysis:** Google Search Console, PageSpeed Insights, keyword research
+- **User Experience:** evaluating navigation and paths to "Donate" and "Request Info"
+- **Strategic Recommendations:** prioritizing fixes by impact versus effort
 
 ---
 
-## [Project Title 4: Client Consulting & Campaign Optimization]
+## Project 2: Wellness Ranch: Google Ad Grants Strategy
 
-I collaborated with a client to assess and optimize their existing marketing efforts. Through audits, persona development, and campaign refinement, I helped improve ROI and audience engagement.
+*Wellness Ranch Equine Assisted Therapy · Fall 2026*
+
+Eligible nonprofits can receive free Google Search advertising through **Google Ad Grants**, but the program has strict quality rules. I designed a campaign strategy that meets those rules and ties every ad to a measurable goal.
+
+**Proposed campaign structure:**
+
+| Campaign | Example keywords | Goal (conversion) |
+|---|---|---|
+| Therapy Services | equine therapy for anxiety, horse therapy for veterans | Inquiry form submission |
+| Get Involved | volunteer with horses near me | Volunteer sign-up |
+| Support Our Mission | donate to equine therapy | Donate-button click |
+| Brand | Wellness Ranch therapy | Any key event |
+
+**Built to meet Ad Grants policy:** at least a 5% account click-through rate, no single-word keywords, conversion tracking through GA4, smart bidding (Maximize Conversions), and at least 2 sitelinks.
 
 **Skills Demonstrated:**
 
-- **Client Consulting:** Provided clear insights and strategic guidance.
-- **Persona Development:** Built target personas to guide messaging.
-- **Campaign Optimization:** Identified and addressed areas of underperformance.
-- **Data-Driven Adjustments:** Leveraged analytics to refine tactics.
+- **Paid Search Strategy:** campaign and ad-group structure, keyword research
+- **Ad Copywriting:** responsive search ad headlines and descriptions
+- **Measurement Planning:** connecting ads to GA4 conversion events
+
+---
+
+## Project 3: Urban Youth Workers Institute: Digital Content Campaigns
+
+*Marketing Intern · April 2025 – June 2025*
+
+I worked with marketing leadership to plan and execute digital campaigns across **social media, email and web** for a nonprofit that trains and supports urban youth leaders.
+
+**Results:**
+
+- **74K+** views
+- **2.7K+** interactions
+- **338** new Instagram followers
+
+**Skills Demonstrated:**
+
+- **Content Strategy:** planning content around campaign goals and audience interests
+- **Multi-Channel Campaigns:** coordinating social, email (Mailchimp) and web
+- **Creative Production:** designing assets in Adobe Creative Suite and Canva
+
+---
+
+## Project 4: Biola University: Instagram Growth Strategy
+
+*Marketing Intern, Office of Student Enrichment and Intercultural Development · August 2024 – May 2025*
+
+I managed social media campaigns and content calendars for a university office, working with campus partners to reach more students.
+
+**Results:**
+
+- **+17%** Instagram followers over nine months
+- **52K+** views
+- **1.3K+** interactions
+
+**Skills Demonstrated:**
+
+- **Social Media Management:** content calendars, campaign planning, posting cadence
+- **Audience Engagement:** targeted content for specific student communities
+- **Brand Consistency:** digital and print materials aligned with university guidelines
+
+---
+
+*Want to see the data side of my work? Visit [Marketing Analytics](marketing-analytics.qmd).*

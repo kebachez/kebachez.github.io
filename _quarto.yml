@@ -9,7 +9,7 @@ website:
         href: index.qmd
       - text: "Marketing Analytics"
         href: marketing-analytics.qmd
-      - text: "Strategic Marketing"
+      - text: "Digital Marketing"
         href: strategic-marketing.qmd
       - text: "Résumé"
         href: resume.qmd
