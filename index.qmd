@@ -1,27 +1,65 @@
 ---
-title: "Hi, I'm [Your Name Here]"
+title: "Hi, I'm Kevin Bachez"
+subtitle: "Marketing & Digital Analytics Professional"
+description: "Kevin Bachez is a marketing analytics graduate student at Cal Poly Pomona with 3+ years of digital marketing experience in GA4, SQL, R, Tableau, Looker Studio and SEO."
+toc: false
 ---
-
 
 ::: {.columns}
 ::: {.column width="30%"}
-![](https://placehold.co/530x530?text=images/headshot.jpg){width=100% style="border-radius: 50%;"}
+![](images/headshot.jpg){width=100% style="border-radius: 50%;" fig-alt="Headshot of Kevin Bachez"}
 :::
 ::: {.column width="70%" style="padding-left: 3rem;"}
-I'm a [your profession or area of focus]. I specialize in transforming complex information into clear, engaging, and actionable insights.
+I'm a **marketing analytics graduate student** with 3+ years of digital marketing experience. I help organizations understand **who visits their website, what those visitors do, and what to change next**, using GA4 event tracking, KPI dashboards and conversion measurement.
+
+📄 [View my résumé](resume.qmd)
+
+✉️ [Email me](mailto:kevinb.03@outlook.com)
+
+💼 [LinkedIn](www.linkedin.com/in/kevin-bachez)
 :::
 :::
 
 ## About Me
 
-I hold a <span class="highlight">[Your Degree or Current Program]</span> from [Your Institution].
+I'm pursuing an <span class="highlight">M.S. in Digital Marketing and Analytics</span> at California State Polytechnic University, Pomona (expected 2027), and I earned my B.S. in Business Administration from Biola University in 2025.
 
+My path started on the creative side: growing social media audiences for a nonprofit, a university office and a small business. Seeing which posts actually moved the numbers got me curious about the data behind them. Today I combine both sides: I build the measurement, analyze the results in SQL, R, Tableau and Looker Studio, and turn them into recommendations a team can act on. I'm bilingual in English and Spanish.
 
+## Career Objective
 
-## Let's Connect
+To join a marketing team as a **Marketing Analyst** or **Digital Analytics Specialist**, building tracking plans and dashboards that connect website and campaign performance to real business goals.
 
-You can [email me](mailto:you@example.com) or connect on [LinkedIn](https://www.linkedin.com/in/your-profile).
+## Highlights
+
+::: {.columns}
+::: {.column width="33%"}
+#### 📈 74K+ views
+Digital content strategy at Urban Youth Workers Institute generated 74K+ views, 2.7K+ interactions and 338 new Instagram followers.
+:::
+::: {.column width="33%"}
+#### 🚀 +17% followers
+Grew Biola University's Office of Student Enrichment Instagram by 17% in nine months, with 52K+ views.
+:::
+::: {.column width="33%"}
+#### 🐴 GA4 for a nonprofit
+Implementing GA4 event tracking and a KPI dashboard for Wellness Ranch Equine Assisted Therapy.
+:::
+:::
+
+## What I Do
+
+- **Measure:** GA4 event tracking, conversion measurement, KPI development
+- **Analyze:** SQL, R, Excel, survey research in Qualtrics
+- **Visualize:** Tableau, Looker Studio, Power BI
+- **Market:** SEO analysis, social media analytics, email marketing, content strategy
+
+## Explore My Work
+
+- [**Digital Marketing**](strategic-marketing.qmd): SEO, Google Ad Grants strategy and social media campaigns
+- [**Marketing Analytics**](marketing-analytics.qmd): GA4, dashboards and research projects
+- [**Résumé**](resume.qmd): experience, education and skills
 
 ---
 
-*Welcome to my portfolio.*
+*Thanks for visiting. Let's connect!*
