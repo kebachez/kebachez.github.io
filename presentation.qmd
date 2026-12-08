@@ -17,6 +17,8 @@ format:
     chalkboard: true
     menu: true
     hash-type: number
+    include-in-header: includes/gtm-head.html
+    include-before-body: includes/gtm-body.html
     # logo: images/wellness-ranch-logo.png
     title-slide-attributes:
       data-background-color: "#23402A"
