@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Implementing GA4 event tracking and a KPI dashboard to measure donations and therapy inquiries for a nonprofit.">
 
-<title>Social Media Engagement Analysis – YOUR NAME</title>
+<title>Wellness Ranch: GA4 Tracking &amp; KPI Dashboard – Kevin Bachez</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -77,6 +78,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 
 
+<meta property="og:title" content="Wellness Ranch: GA4 Tracking &amp; KPI Dashboard – Kevin Bachez">
+<meta property="og:description" content="Implementing GA4 event tracking and a KPI dashboard to measure donations and therapy inquiries for a nonprofit.">
+<meta property="og:image" content="https://placehold.co/600x400/1F3A5F/FFFFFF?text=GA4+%26+KPI+Dashboard">
+<meta property="og:site_name" content="Kevin Bachez">
+<meta name="twitter:title" content="Wellness Ranch: GA4 Tracking &amp; KPI Dashboard – Kevin Bachez">
+<meta name="twitter:description" content="Implementing GA4 event tracking and a KPI dashboard to measure donations and therapy inquiries for a nonprofit.">
+<meta name="twitter:image" content="https://placehold.co/600x400/1F3A5F/FFFFFF?text=GA4+%26+KPI+Dashboard">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -87,7 +96,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">YOUR NAME</span>
+    <span class="navbar-title">Kevin Bachez</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -101,16 +110,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../strategic-marketing.html"> 
+<span class="menu-text">Digital Marketing</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../marketing-analytics.html"> 
 <span class="menu-text">Marketing Analytics</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../strategic-marketing.html"> 
-<span class="menu-text">Strategic Marketing</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../resume.html"> 
 <span class="menu-text">Résumé</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../presentation.html"> 
+<span class="menu-text">Wellness Ranch Project</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -134,16 +147,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Social Media Engagement Analysis</h1>
+<h1 class="title">Wellness Ranch: GA4 Tracking &amp; KPI Dashboard</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">Social Media</div>
-    <div class="quarto-category">Engagement Metrics</div>
-    <div class="quarto-category">Content Strategy</div>
-    <div class="quarto-category">Audience Analysis</div>
-    <div class="quarto-category">Analytics</div>
+    <div class="quarto-category">GA4</div>
+    <div class="quarto-category">Conversion Tracking</div>
+    <div class="quarto-category">Looker Studio</div>
+    <div class="quarto-category">Nonprofit</div>
   </div>
   </div>
 
+<div>
+  <div class="description">
+    Implementing GA4 event tracking and a KPI dashboard to measure donations and therapy inquiries for a nonprofit.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -158,39 +175,50 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </header>
 
 
+<p><em>Wellness Ranch Equine Assisted Therapy · August 2026 – Summer 2027</em></p>
 <section id="overview" class="level4">
 <h4 class="anchored" data-anchor-id="overview"><strong>Overview</strong></h4>
-<p>This analysis examined engagement metrics across multiple social media platforms to identify content trends, audience preferences, and posting strategies that drive performance.</p>
+<p>Wellness Ranch is a nonprofit that offers equine-assisted therapy. Its leadership needed to know whether the website was actually helping people <strong>find the ranch, donate and request therapy services</strong>. Until now, nobody could answer that with data. I am implementing and validating <strong>GA4 event tracking</strong> for lead generation and conversions, and building a <strong>KPI dashboard</strong> so the team can track performance every month.</p>
+</section>
+<section id="business-questions" class="level4">
+<h4 class="anchored" data-anchor-id="business-questions"><strong>Business Questions</strong></h4>
+<ol type="1">
+<li>Which website pages receive the highest engagement?</li>
+<li>Which traffic sources bring the most visitors?</li>
+<li>How often do visitors click “Donate” or submit an inquiry form?</li>
+<li>What changes could increase website conversions?</li>
+</ol>
+</section>
+<section id="approach" class="level4">
+<h4 class="anchored" data-anchor-id="approach"><strong>Approach</strong></h4>
+<ul>
+<li>Defined key events: inquiry form submissions, donate-button clicks, phone and email clicks</li>
+<li>Set up and tested tracking in GA4 (and Google Tag Manager)</li>
+<li>Built a Looker Studio dashboard for sessions, engagement rate, top pages, traffic sources and conversion rate</li>
+<li>Will analyze trends over time and recommend improvements to leadership</li>
+</ul>
+<!-- ADD later: a dashboard screenshot and 2–3 key findings -->
 </section>
 <div class="columns">
 <div class="column" style="width:50%;">
 <section id="learning-outcomes" class="level4">
 <h4 class="anchored" data-anchor-id="learning-outcomes"><strong>Learning Outcomes</strong></h4>
 <ul>
-<li>Aggregate and clean social media data.<br>
-</li>
-<li>Identify high-performing content formats.<br>
-</li>
-<li>Understand audience behavior and peak times.<br>
-</li>
-<li>Support social strategy with data-backed recommendations.<br>
-</li>
-<li>Visualize results in an executive summary.</li>
+<li>Translate a nonprofit’s goals into measurable KPIs</li>
+<li>Implement and validate GA4 event tracking</li>
+<li>Monitor performance through a live dashboard</li>
+<li>Communicate insights to non-technical leadership</li>
 </ul>
 </section>
 </div><div class="column" style="width:50%;">
-<section id="key-skills-gained" class="level4">
-<h4 class="anchored" data-anchor-id="key-skills-gained"><strong>Key Skills Gained</strong></h4>
+<section id="key-skills" class="level4">
+<h4 class="anchored" data-anchor-id="key-skills"><strong>Key Skills</strong></h4>
 <ul>
-<li>Social analytics<br>
-</li>
-<li>Platform metric APIs<br>
-</li>
-<li>Content performance tracking<br>
-</li>
-<li>Audience insights<br>
-</li>
-<li>Strategic planning</li>
+<li>Google Analytics 4 (GA4)</li>
+<li>Google Tag Manager</li>
+<li>Looker Studio dashboards</li>
+<li>Conversion measurement</li>
+<li>KPI development</li>
 </ul>
 </section>
 </div>
@@ -272,7 +300,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/kebachez\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

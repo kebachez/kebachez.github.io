@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Using GA4 and R to analyze who visits this portfolio, where they come from and which pages they engage with.">
 
-<title>Marketing Funnel Attribution Model – YOUR NAME</title>
+<title>Portfolio Website Traffic Analysis – Kevin Bachez</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -77,6 +78,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 
 
+<meta property="og:title" content="Portfolio Website Traffic Analysis – Kevin Bachez">
+<meta property="og:description" content="Using GA4 and R to analyze who visits this portfolio, where they come from and which pages they engage with.">
+<meta property="og:image" content="https://placehold.co/600x400/6B7A8F/FFFFFF?text=Website+Traffic+Analysis">
+<meta property="og:site_name" content="Kevin Bachez">
+<meta name="twitter:title" content="Portfolio Website Traffic Analysis – Kevin Bachez">
+<meta name="twitter:description" content="Using GA4 and R to analyze who visits this portfolio, where they come from and which pages they engage with.">
+<meta name="twitter:image" content="https://placehold.co/600x400/6B7A8F/FFFFFF?text=Website+Traffic+Analysis">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -87,7 +96,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">YOUR NAME</span>
+    <span class="navbar-title">Kevin Bachez</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -101,16 +110,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../strategic-marketing.html"> 
+<span class="menu-text">Digital Marketing</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../marketing-analytics.html"> 
 <span class="menu-text">Marketing Analytics</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../strategic-marketing.html"> 
-<span class="menu-text">Strategic Marketing</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../resume.html"> 
 <span class="menu-text">Résumé</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../presentation.html"> 
+<span class="menu-text">Wellness Ranch Project</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -134,16 +147,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Marketing Funnel Attribution Model</h1>
+<h1 class="title">Portfolio Website Traffic Analysis</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">Attribution</div>
-    <div class="quarto-category">Marketing Funnel</div>
-    <div class="quarto-category">Campaign Optimization</div>
-    <div class="quarto-category">Analytics Modeling</div>
-    <div class="quarto-category">Data Science</div>
+    <div class="quarto-category">GA4</div>
+    <div class="quarto-category">R</div>
+    <div class="quarto-category">Web Analytics</div>
   </div>
   </div>
 
+<div>
+  <div class="description">
+    Using GA4 and R to analyze who visits this portfolio, where they come from and which pages they engage with.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -158,39 +174,38 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </header>
 
 
+<p><em>Personal project · Fall 2026</em></p>
 <section id="overview" class="level4">
 <h4 class="anchored" data-anchor-id="overview"><strong>Overview</strong></h4>
-<p>This project developed a marketing attribution model to assign credit to touchpoints throughout the conversion journey. The insights supported channel optimization and budget reallocation.</p>
+<p>I treat my own portfolio like a client’s website. Using <strong>GA4</strong> data collected through Google Tag Manager, I analyze how many people visit, which channels bring them, and which projects they engage with. The analysis is done in <strong>R</strong> and published as a reproducible Quarto report.</p>
+</section>
+<section id="business-questions" class="level4">
+<h4 class="anchored" data-anchor-id="business-questions"><strong>Business Questions</strong></h4>
+<ol type="1">
+<li>How many visitors access my portfolio?</li>
+<li>Which pages receive the most views?</li>
+<li>Which traffic sources bring the most visitors?</li>
+<li>How does engagement change over time?</li>
+</ol>
 </section>
 <div class="columns">
 <div class="column" style="width:50%;">
 <section id="learning-outcomes" class="level4">
 <h4 class="anchored" data-anchor-id="learning-outcomes"><strong>Learning Outcomes</strong></h4>
 <ul>
-<li>Track multi-touch customer journeys.<br>
-</li>
-<li>Model attribution using first-touch, last-touch, and linear approaches.<br>
-</li>
-<li>Visualize funnel performance.<br>
-</li>
-<li>Quantify channel impact on conversion.<br>
-</li>
-<li>Guide future campaign investment decisions.</li>
+<li>Set up tracking on a live website</li>
+<li>Analyze GA4 exports in R</li>
+<li>Build reproducible reports with Quarto</li>
 </ul>
 </section>
 </div><div class="column" style="width:50%;">
-<section id="key-skills-gained" class="level4">
-<h4 class="anchored" data-anchor-id="key-skills-gained"><strong>Key Skills Gained</strong></h4>
+<section id="key-skills" class="level4">
+<h4 class="anchored" data-anchor-id="key-skills"><strong>Key Skills</strong></h4>
 <ul>
-<li>Attribution modeling<br>
-</li>
-<li>Funnel analysis<br>
-</li>
-<li>Data visualization<br>
-</li>
-<li>Campaign performance analysis<br>
-</li>
-<li>R or Python analytics pipelines</li>
+<li>GA4 &amp; Google Tag Manager</li>
+<li>R (dplyr, ggplot2)</li>
+<li>Data visualization</li>
+<li>Quarto</li>
 </ul>
 </section>
 </div>
@@ -272,7 +287,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/kebachez\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

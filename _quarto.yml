@@ -1,26 +1,29 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "YOUR NAME"
+  title: "Kevin Bachez"
+  description: "Marketing & digital analytics portfolio of Kevin Bachez – GA4, SQL, R, Tableau, Looker Studio and SEO. M.S. Digital Marketing & Analytics, Cal Poly Pomona."
+  site-url: "https://kebachez.github.io"
+  open-graph: true
+  twitter-card: true
   navbar:
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Marketing Analytics"
-        href: marketing-analytics.qmd
       - text: "Digital Marketing"
         href: strategic-marketing.qmd
+      - text: "Marketing Analytics"
+        href: marketing-analytics.qmd
       - text: "Résumé"
         href: resume.qmd
       - text: "Wellness Ranch Project"
         href: presentation.qmd
 
-
 format:
   html:
     theme: [flatly, theme.scss]
     toc: true
-    include-in-header: includes/gtm-head.html      # Injects GTM script into <head>
-    include-before-body: includes/gtm-body.html    # Injects GTM noscript immediately after <body> opens
-
+    include-in-header: includes/gtm-head.html
+    include-before-body: includes/gtm-body.html

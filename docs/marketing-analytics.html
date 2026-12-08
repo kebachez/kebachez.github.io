@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Digital marketing projects by Kevin Bachez: SEO audit, Google Ad Grants strategy, and social media campaigns that grew audiences for nonprofit and university clients.">
+<meta name="description" content="Marketing analytics projects by Kevin Bachez: GA4 event tracking, KPI dashboards, conversion measurement and survey research using R, SQL, Tableau and Looker Studio.">
 
-<title>Digital Marketing – YOUR NAME</title>
+<title>Marketing Analytics – Kevin Bachez</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -31,6 +31,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
@@ -69,6 +71,35 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description","listing-categories"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -77,7 +108,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-123ABC78');</script>
 <!-- End Google Tag Manager -->
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<meta property="og:title" content="Marketing Analytics – Kevin Bachez">
+<meta property="og:description" content="Marketing analytics projects by Kevin Bachez: GA4 event tracking, KPI dashboards, conversion measurement and survey research using R, SQL, Tableau and Looker Studio.">
+<meta property="og:site_name" content="Kevin Bachez">
+<meta name="twitter:title" content="Marketing Analytics – Kevin Bachez">
+<meta name="twitter:description" content="Marketing analytics projects by Kevin Bachez: GA4 event tracking, KPI dashboards, conversion measurement and survey research using R, SQL, Tableau and Looker Studio.">
+<meta name="twitter:card" content="summary">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -88,7 +154,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">YOUR NAME</span>
+    <span class="navbar-title">Kevin Bachez</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -102,12 +168,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./marketing-analytics.html"> 
-<span class="menu-text">Marketing Analytics</span></a>
+    <a class="nav-link" href="./strategic-marketing.html"> 
+<span class="menu-text">Digital Marketing</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="./strategic-marketing.html" aria-current="page"> 
-<span class="menu-text">Digital Marketing</span></a>
+    <a class="nav-link active" href="./marketing-analytics.html" aria-current="page"> 
+<span class="menu-text">Marketing Analytics</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./resume.html"> 
@@ -133,13 +199,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#project-1-wellness-ranch-seo-audit-optimization-plan" id="toc-project-1-wellness-ranch-seo-audit-optimization-plan" class="nav-link active" data-scroll-target="#project-1-wellness-ranch-seo-audit-optimization-plan">Project 1: Wellness Ranch: SEO Audit &amp; Optimization Plan</a></li>
-  <li><a href="#project-2-wellness-ranch-google-ad-grants-strategy" id="toc-project-2-wellness-ranch-google-ad-grants-strategy" class="nav-link" data-scroll-target="#project-2-wellness-ranch-google-ad-grants-strategy">Project 2: Wellness Ranch: Google Ad Grants Strategy</a></li>
-  <li><a href="#project-3-urban-youth-workers-institute-digital-content-campaigns" id="toc-project-3-urban-youth-workers-institute-digital-content-campaigns" class="nav-link" data-scroll-target="#project-3-urban-youth-workers-institute-digital-content-campaigns">Project 3: Urban Youth Workers Institute: Digital Content Campaigns</a></li>
-  <li><a href="#project-4-biola-university-instagram-growth-strategy" id="toc-project-4-biola-university-instagram-growth-strategy" class="nav-link" data-scroll-target="#project-4-biola-university-instagram-growth-strategy">Project 4: Biola University: Instagram Growth Strategy</a></li>
+  <li><a href="#what-youll-find" id="toc-what-youll-find" class="nav-link active" data-scroll-target="#what-youll-find">What You’ll Find</a></li>
   </ul>
 </nav>
-    </div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Q29uc3VtZXIlMjBCZWhhdmlvcg==">Consumer Behavior <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q29udmVyc2lvbiUyMFRyYWNraW5n">Conversion Tracking <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R0E0">GA4 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TG9va2VyJTIwU3R1ZGlv">Looker Studio <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Tm9ucHJvZml0">Nonprofit <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UXVhbHRyaWNz">Qualtrics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U3VydmV5JTIwUmVzZWFyY2g=">Survey Research <span class="quarto-category-count">(1)</span></div><div class="category" data-category="V2ViJTIwQW5hbHl0aWNz">Web Analytics <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 <!-- Google Tag Manager (noscript) -->
@@ -148,12 +211,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Digital Marketing</h1>
+<h1 class="title">Marketing Analytics</h1>
 </div>
 
 <div>
   <div class="description">
-    Digital marketing projects by Kevin Bachez: SEO audit, Google Ad Grants strategy, and social media campaigns that grew audiences for nonprofit and university clients.
+    Marketing analytics projects by Kevin Bachez: GA4 event tracking, KPI dashboards, conversion measurement and survey research using R, SQL, Tableau and Looker Studio.
   </div>
 </div>
 
@@ -170,129 +233,119 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </header>
 
 
-<p>Below are selected projects from my work in <strong>SEO, paid search strategy and social media marketing</strong>. Each one starts with a real organization’s goal, whether more donors, more students reached or more customers, and shows how I used digital channels to move it.</p>
-<div class="columns">
-<div class="column" style="width:25%;">
-<p><strong>4</strong> projects</p>
-</div><div class="column" style="width:25%;">
-<p><strong>126K+</strong> views generated</p>
-</div><div class="column" style="width:25%;">
-<p><strong>4K+</strong> interactions</p>
-</div><div class="column" style="width:25%;">
-<p><strong>3</strong> nonprofit / campus clients</p>
+<p>Below are projects where I turn marketing data into decisions. Whether I’m setting up GA4 tracking, building a KPI dashboard or designing a survey, I start with a <strong>business question</strong>, measure the right things, and end with a <strong>recommendation someone can act on</strong>.</p>
+<section id="what-youll-find" class="level2">
+<h2 class="anchored" data-anchor-id="what-youll-find">What You’ll Find</h2>
+<ul>
+<li><strong>Web Analytics &amp; Conversion Tracking:</strong> GA4 event tracking and conversion measurement</li>
+<li><strong>Dashboards &amp; Data Visualization:</strong> KPI monitoring in Looker Studio and Tableau</li>
+<li><strong>Consumer Research:</strong> survey design and analysis in Qualtrics</li>
+<li><strong>Reproducible Reporting:</strong> analysis in R and Quarto</li>
+</ul>
+<p><em>Click any card to read the full project.</em></p>
+<hr>
+
+
+
+</section>
+
+<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="R0E0JTJDQ29udmVyc2lvbiUyMFRyYWNraW5nJTJDTG9va2VyJTIwU3R1ZGlvJTJDTm9ucHJvZml0" data-listing-file-modified-sort="1796699367076" data-listing-reading-time-sort="2" data-listing-word-count-sort="213">
+<a href="./listings/01-campaign-insights-dashboard.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="https://placehold.co/600x400/1F3A5F/FFFFFF?text=GA4+%26+KPI+Dashboard" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Wellness Ranch: GA4 Tracking &amp; KPI Dashboard
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('R0E0'); return false;">GA4</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q29udmVyc2lvbiUyMFRyYWNraW5n'); return false;">Conversion Tracking</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TG9va2VyJTIwU3R1ZGlv'); return false;">Looker Studio</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Tm9ucHJvZml0'); return false;">Nonprofit</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>Implementing GA4 event tracking and a KPI dashboard to measure donations and therapy inquiries for a nonprofit.</p>
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+
 </div>
 </div>
-<hr>
-<section id="project-1-wellness-ranch-seo-audit-optimization-plan" class="level2">
-<h2 class="anchored" data-anchor-id="project-1-wellness-ranch-seo-audit-optimization-plan">Project 1: Wellness Ranch: SEO Audit &amp; Optimization Plan</h2>
-<p><em>Wellness Ranch Equine Assisted Therapy · August 2026 – Present</em></p>
-<p>Wellness Ranch is a nonprofit that provides equine-assisted therapy. Families, veterans and donors searching online have trouble finding it, and with almost no paid budget, organic search is its most cost-effective growth channel. I am auditing the website’s SEO and user engagement to recommend improvements in <strong>digital visibility, donor outreach and conversion</strong>.</p>
-<p><strong>What the audit covers:</strong></p>
-<ul>
-<li><strong>Technical SEO:</strong> indexing, page speed (Core Web Vitals), mobile usability, sitemap</li>
-<li><strong>On-page SEO:</strong> title tags, meta descriptions, headings, image alt text</li>
-<li><strong>Keyword gaps:</strong> what people search for, such as “equine therapy for veterans” or “horse therapy for kids,” compared with which pages exist</li>
-<li><strong>Local SEO:</strong> Google Business Profile completeness and reviews</li>
-</ul>
-<p><strong>Skills Demonstrated:</strong></p>
-<ul>
-<li><strong>SEO Analysis:</strong> Google Search Console, PageSpeed Insights, keyword research</li>
-<li><strong>User Experience:</strong> evaluating navigation and paths to “Donate” and “Request Info”</li>
-<li><strong>Strategic Recommendations:</strong> prioritizing fixes by impact versus effort</li>
-</ul>
-<hr>
-</section>
-<section id="project-2-wellness-ranch-google-ad-grants-strategy" class="level2">
-<h2 class="anchored" data-anchor-id="project-2-wellness-ranch-google-ad-grants-strategy">Project 2: Wellness Ranch: Google Ad Grants Strategy</h2>
-<p><em>Wellness Ranch Equine Assisted Therapy · Fall 2026</em></p>
-<p>Eligible nonprofits can receive free Google Search advertising through <strong>Google Ad Grants</strong>, but the program has strict quality rules. I designed a campaign strategy that meets those rules and ties every ad to a measurable goal.</p>
-<p><strong>Proposed campaign structure:</strong></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Campaign</th>
-<th>Example keywords</th>
-<th>Goal (conversion)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Therapy Services</td>
-<td>equine therapy for anxiety, horse therapy for veterans</td>
-<td>Inquiry form submission</td>
-</tr>
-<tr class="even">
-<td>Get Involved</td>
-<td>volunteer with horses near me</td>
-<td>Volunteer sign-up</td>
-</tr>
-<tr class="odd">
-<td>Support Our Mission</td>
-<td>donate to equine therapy</td>
-<td>Donate-button click</td>
-</tr>
-<tr class="even">
-<td>Brand</td>
-<td>Wellness Ranch therapy</td>
-<td>Any key event</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Built to meet Ad Grants policy:</strong> at least a 5% account click-through rate, no single-word keywords, conversion tracking through GA4, smart bidding (Maximize Conversions), and at least 2 sitelinks.</p>
-<p><strong>Skills Demonstrated:</strong></p>
-<ul>
-<li><strong>Paid Search Strategy:</strong> campaign and ad-group structure, keyword research</li>
-<li><strong>Ad Copywriting:</strong> responsive search ad headlines and descriptions</li>
-<li><strong>Measurement Planning:</strong> connecting ads to GA4 conversion events</li>
-</ul>
-<hr>
-</section>
-<section id="project-3-urban-youth-workers-institute-digital-content-campaigns" class="level2">
-<h2 class="anchored" data-anchor-id="project-3-urban-youth-workers-institute-digital-content-campaigns">Project 3: Urban Youth Workers Institute: Digital Content Campaigns</h2>
-<p><em>Marketing Intern · April 2025 – June 2025</em></p>
-<p>I worked with marketing leadership to plan and execute digital campaigns across <strong>social media, email and web</strong> for a nonprofit that trains and supports urban youth leaders.</p>
-<p><strong>Results:</strong></p>
-<ul>
-<li><strong>74K+</strong> views</li>
-<li><strong>2.7K+</strong> interactions</li>
-<li><strong>338</strong> new Instagram followers</li>
-</ul>
-<p><strong>Skills Demonstrated:</strong></p>
-<ul>
-<li><strong>Content Strategy:</strong> planning content around campaign goals and audience interests</li>
-<li><strong>Multi-Channel Campaigns:</strong> coordinating social, email (Mailchimp) and web</li>
-<li><strong>Creative Production:</strong> designing assets in Adobe Creative Suite and Canva</li>
-</ul>
-<hr>
-</section>
-<section id="project-4-biola-university-instagram-growth-strategy" class="level2">
-<h2 class="anchored" data-anchor-id="project-4-biola-university-instagram-growth-strategy">Project 4: Biola University: Instagram Growth Strategy</h2>
-<p><em>Marketing Intern, Office of Student Enrichment and Intercultural Development · August 2024 – May 2025</em></p>
-<p>I managed social media campaigns and content calendars for a university office, working with campus partners to reach more students.</p>
-<p><strong>Results:</strong></p>
-<ul>
-<li><strong>+17%</strong> Instagram followers over nine months</li>
-<li><strong>52K+</strong> views</li>
-<li><strong>1.3K+</strong> interactions</li>
-</ul>
-<p><strong>Skills Demonstrated:</strong></p>
-<ul>
-<li><strong>Social Media Management:</strong> content calendars, campaign planning, posting cadence</li>
-<li><strong>Audience Engagement:</strong> targeted content for specific student communities</li>
-<li><strong>Brand Consistency:</strong> digital and print materials aligned with university guidelines</li>
-</ul>
-<hr>
-<p><em>Want to see the data side of my work? Visit <a href="./marketing-analytics.html">Marketing Analytics</a>.</em></p>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="U3VydmV5JTIwUmVzZWFyY2glMkNRdWFsdHJpY3MlMkNDb25zdW1lciUyMEJlaGF2aW9y" data-listing-file-modified-sort="1796699376233" data-listing-reading-time-sort="1" data-listing-word-count-sort="138">
+<a href="./listings/02-seo-benchmarking-analysis.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="https://placehold.co/600x400/2E7D6B/FFFFFF?text=Consumer+Research" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Customer Analytics &amp; Market Research
+</h5>
+<div class="listing-categories">
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5JTIwUmVzZWFyY2g='); return false;">Survey Research</div>
 
-</section>
+<div class="listing-category" onclick="window.quartoListingCategory('UXVhbHRyaWNz'); return false;">Qualtrics</div>
 
-</main> <!-- /main -->
+<div class="listing-category" onclick="window.quartoListingCategory('Q29uc3VtZXIlMjBCZWhhdmlvcg=='); return false;">Consumer Behavior</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>Designing Qualtrics surveys and analytical frameworks to turn consumer data into marketing recommendations.</p>
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="R0E0JTJDUiUyQ1dlYiUyMEFuYWx5dGljcw==" data-listing-file-modified-sort="1796699386011" data-listing-reading-time-sort="1" data-listing-word-count-sort="114">
+<a href="./listings/03-customer-segmentation-clustering.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="https://placehold.co/600x400/6B7A8F/FFFFFF?text=Website+Traffic+Analysis" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Portfolio Website Traffic Analysis
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('R0E0'); return false;">GA4</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('V2ViJTIwQW5hbHl0aWNz'); return false;">Web Analytics</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>Using GA4 and R to analyze who visits this portfolio, where they come from and which pages they engage with.</p>
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+
+</div>
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -366,7 +419,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/kebachez\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
