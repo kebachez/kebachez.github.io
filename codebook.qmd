@@ -1,0 +1,49 @@
+---
+title: "Data Codebook"
+description: "Data sources, export steps and variable definitions for the GA4 datasets behind Kevin Bachez's portfolio traffic report."
+---
+
+## Data Source
+
+- **Platform:** Google Analytics 4, tracking kebachez.github.io through the Google tag
+- **Collection start:** December 2026
+- **Files:** `data/ga4_daily.csv` and `data/ga4_pages.csv`
+- **Processing:** cleaned and analyzed in R (`readr`, `dplyr`, `ggplot2`, `plotly`). The full code is on the [Traffic Report](traffic-analytics.qmd) page.
+
+## How the Data Was Exported
+
+1. In GA4, open **Explore → Blank** (Free form).
+2. **Date range:** from the first day of tracking to today.
+3. **Dimensions:** Date, Session default channel group, Page title.
+   **Metrics:** Sessions, Engaged sessions, Views, Active users.
+4. **Daily file:** Rows = *Date* + *Session default channel group*; Values = *Sessions, Engaged sessions, Views, Active users*; Show rows = 500. Download as CSV and save as `ga4_daily.csv`.
+5. **Pages file:** Rows = *Page title*; Values = *Views, Active users*; Show rows = 500. Download as CSV and save as `ga4_pages.csv`.
+
+GA4 adds comment lines starting with `#` and a totals row to each export; the R code removes both automatically.
+
+## `ga4_daily.csv`
+
+| Variable | Type | GA4 name | Definition |
+|---|---|---|---|
+| date | Date (YYYYMMDD) | Date | Day of activity |
+| channel | Text | Session default channel group | How the visit arrived (Direct, Organic Search, Organic Social, Referral…) |
+| sessions | Integer | Sessions | Number of visits |
+| engaged_sessions | Integer | Engaged sessions | Visits lasting 10+ seconds, with 2+ page views, or with a key event |
+| views | Integer | Views | Pages viewed |
+| active_users | Integer | Active users | Distinct users with engagement |
+
+## `ga4_pages.csv`
+
+| Variable | Type | GA4 name | Definition |
+|---|---|---|---|
+| page_title | Text | Page title | The page's title, e.g. "Résumé – Kevin Bachez" |
+| views | Integer | Views | Times the page was viewed |
+| active_users | Integer | Active users | Distinct users who viewed the page |
+
+## Derived Metrics
+
+| Metric | Formula |
+|---|---|
+| Engagement rate | engaged_sessions ÷ sessions |
+| Channel share | channel sessions ÷ total sessions |
+| Days tracked | number of distinct dates |

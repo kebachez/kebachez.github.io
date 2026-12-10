@@ -1,0 +1,188 @@
+---
+title: "Website Traffic Analytics"
+subtitle: "Is my portfolio reaching the people it was built for?"
+description: "Reproducible GA4 analysis of Kevin Bachez's portfolio website: sessions, traffic channels, top pages and engagement, built with R and Quarto."
+date: last-modified
+format:
+  html:
+    code-fold: true
+    code-summary: "Show the R code"
+---
+
+## About This Analysis
+
+I treat my own portfolio like a client's website. This report uses **Google Analytics 4** data from kebachez.github.io to answer four questions:
+
+1. How much traffic does the site get, and how is it trending?
+2. Which channels bring visitors, and do those visitors engage?
+3. Which pages get the most attention?
+4. What should I change to reach more recruiters and employers?
+
+**Audience:** me as the site owner, plus employers who want to see how I measure my own work.
+**Data:** GA4 exports (see the [Data Codebook](codebook.qmd)) · **Method:** descriptive statistics and data visualization in R.
+
+```{r}
+#| label: setup
+library(readr)
+library(dplyr)
+library(ggplot2)
+library(plotly)
+library(scales)
+
+daily_path <- "data/ga4_daily.csv"
+pages_path <- "data/ga4_pages.csv"
+has_data   <- file.exists(daily_path) && file.exists(pages_path)
+
+# Turn GA4 column names into R-friendly names: "Engaged sessions" -> "engaged_sessions"
+clean_names <- function(df) {
+  nm <- gsub("[^a-z0-9]+", "_", tolower(names(df)))
+  names(df) <- gsub("^_|_$", "", nm)
+  df
+}
+
+if (has_data) {
+  daily <- read_csv(daily_path, comment = "#", show_col_types = FALSE) |>
+    clean_names() |>
+    rename(channel = session_default_channel_group) |>
+    filter(grepl("^[0-9]{8}$", as.character(date))) |>          # drop the totals row
+    mutate(date = as.Date(as.character(date), format = "%Y%m%d"))
+
+  pages <- read_csv(pages_path, comment = "#", show_col_types = FALSE) |>
+    clean_names() |>
+    filter(!is.na(page_title), page_title != "",
+           !grepl("total", page_title, ignore.case = TRUE)) |>
+    mutate(page_title = ifelse(nchar(page_title) > 45,
+                               paste0(substr(page_title, 1, 42), "..."), page_title))
+}
+
+theme_kb <- theme_minimal(base_size = 13) +
+  theme(plot.title = element_text(face = "bold", colour = "#1F3A5F"),
+        panel.grid.minor = element_blank())
+```
+
+```{r}
+#| echo: false
+#| results: asis
+#| eval: !expr isFALSE(has_data)
+cat("::: {.callout-note}\nGA4 data files haven't been added yet. See the [Data Codebook](codebook.qmd) for export steps.\n:::\n")
+```
+
+## Key Metrics
+
+```{r}
+#| label: kpis
+#| echo: false
+#| results: asis
+#| eval: !expr has_data
+k <- daily |>
+  summarise(sessions = sum(sessions), engaged = sum(engaged_sessions),
+            views = sum(views), days = n_distinct(date),
+            start = min(date), end = max(date))
+
+card <- function(value, label) {
+  sprintf('<div class="col-6 col-md-3 mb-3"><div class="card h-100 p-3 text-center">
+  <div style="font-size:2rem;font-weight:700;color:#1F3A5F">%s</div>
+  <div class="text-muted small text-uppercase">%s</div></div></div>', value, label)
+}
+
+cat(sprintf("**Reporting period:** %s – %s\n\n", format(k$start, "%b %d"), format(k$end, "%b %d, %Y")))
+cat('<div class="row">',
+    card(comma(k$sessions), "Sessions"),
+    card(comma(k$views), "Page views"),
+    card(percent(k$engaged / k$sessions, 0.1), "Engagement rate"),
+    card(k$days, "Days tracked"),
+    '</div>', sep = "\n")
+```
+
+## Q1 · How is traffic trending?
+
+```{r}
+#| label: trend
+#| eval: !expr has_data
+#| fig-alt: "Daily sessions (bars) and page views (line) for the portfolio site"
+trend <- daily |>
+  group_by(date) |>
+  summarise(sessions = sum(sessions), views = sum(views))
+
+p1 <- ggplot(trend, aes(date)) +
+  geom_col(aes(y = sessions), fill = "#9FD8C8") +
+  geom_line(aes(y = views), colour = "#1F3A5F", linewidth = 1) +
+  geom_point(aes(y = views), colour = "#1F3A5F") +
+  labs(title = "Daily sessions and page views",
+       subtitle = "Bars = sessions · line = page views", x = NULL, y = NULL) +
+  theme_kb
+ggplotly(p1)
+```
+
+<!-- ADD 1–2 sentences: e.g. "Traffic spiked on Dec 10, the day I shared the site on LinkedIn." -->
+
+## Q2 · Which channels bring visitors, and do they engage?
+
+```{r}
+#| label: channels
+#| eval: !expr has_data
+#| fig-alt: "Sessions by channel, colored by engagement rate"
+ch <- daily |>
+  group_by(channel) |>
+  summarise(sessions = sum(sessions), engaged = sum(engaged_sessions)) |>
+  mutate(eng_rate = engaged / sessions, share = sessions / sum(sessions))
+
+p2 <- ggplot(ch, aes(reorder(channel, sessions), sessions, fill = eng_rate,
+                     text = paste0(channel, "<br>Sessions: ", sessions,
+                                   " (", percent(share, 1), ")<br>Engagement rate: ",
+                                   percent(eng_rate, 1)))) +
+  geom_col() + coord_flip() +
+  scale_fill_gradient(low = "#A3B1C2", high = "#2E7D6B", labels = percent,
+                      name = "Engagement\nrate") +
+  labs(title = "Sessions by channel", x = NULL, y = "Sessions") +
+  theme_kb
+ggplotly(p2, tooltip = "text")
+```
+
+```{r}
+#| eval: !expr has_data
+ch |>
+  arrange(desc(sessions)) |>
+  transmute(Channel = channel, Sessions = sessions,
+            `Share of sessions` = percent(share, 1),
+            `Engagement rate` = percent(eng_rate, 1)) |>
+  knitr::kable()
+```
+
+<!-- ADD 1–2 sentences on which channel matters most -->
+
+## Q3 · Which pages get the most attention?
+
+```{r}
+#| label: pages
+#| eval: !expr has_data
+#| fig-alt: "Top 10 pages by views"
+top <- pages |> arrange(desc(views)) |> slice_head(n = 10)
+
+p3 <- ggplot(top, aes(reorder(page_title, views), views,
+                      text = paste0(page_title, "<br>Views: ", views,
+                                    "<br>Active users: ", active_users))) +
+  geom_col(fill = "#1F3A5F") + coord_flip() +
+  labs(title = "Top pages by views", x = NULL, y = "Views") +
+  theme_kb
+ggplotly(p3, tooltip = "text")
+```
+
+<!-- ADD 1–2 sentences: which projects visitors look at, and which they skip -->
+
+## Q4 · Insights → Actions
+
+| What the data shows | What I'll change |
+|---|---|
+| <!-- ADD insight 1 --> | <!-- ADD action 1 --> |
+| <!-- ADD insight 2 --> | <!-- ADD action 2 --> |
+| <!-- ADD insight 3 --> | <!-- ADD action 3 --> |
+
+## Methods & Limitations
+
+- **Data:** every session GA4 recorded since tracking began (a census, not a sample).
+- **Small numbers:** a new portfolio gets little traffic, so percentages are directional, not conclusive.
+- **My own visits** are included unless filtered out with GA4's internal-traffic filter.
+- **Ad blockers** prevent some visits from being recorded, so true traffic is likely higher.
+- **Users aren't additive** across days or rows, so totals use sessions and page views.
+- **Associations, not causes:** a traffic spike after a LinkedIn post suggests, but doesn't prove, that the post caused it.

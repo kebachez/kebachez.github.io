@@ -21,6 +21,12 @@ website:
         href: resume.qmd
       - text: "Wellness Ranch Project"
         href: presentation.qmd
+      - text: "Web Traffic Analytics"
+        menu:
+          - text: "Portfolio Traffic Report"
+            href: traffic-analytics.qmd
+          - text: "Data Codebook"
+            href: codebook.qmd
 
 format:
   html:
