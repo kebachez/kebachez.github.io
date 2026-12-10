@@ -1,12 +1,15 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - robots.txt
 
 website:
   title: "Kevin Bachez"
   description: "Marketing & digital analytics portfolio of Kevin Bachez – GA4, SQL, R, Tableau, Looker Studio and SEO. M.S. Digital Marketing & Analytics, Cal Poly Pomona."
   site-url: "https://kebachez.github.io"
   google-analytics: "G-C9G2VBZRG4"
+  favicon: images/headshot.jpg
   open-graph: true
   twitter-card: true
   navbar:

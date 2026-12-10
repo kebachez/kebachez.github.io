@@ -6,18 +6,18 @@
 /*-- scss:defaults --*/
 
 // ── Brand Palette ────────────────────────────────
-$color-primary:   #123456;  // ← Replace with brand primary
-$color-secondary: #ABCDEF;  // ← Replace with brand secondary
+$color-primary:   #1F3A5F;  // navy – page titles
+$color-secondary: #3A8C78;  // teal – section headings
 
 // Optional accent & neutral tones
-$accent-1:  #FF7F00;  // e.g., highlight / link
-$accent-2:  #A6CE6E;  // e.g., success
+$accent-1:  #2E7D6B;        // links & highlights (replaces orange)
+$accent-2:  #9FD8C8;        // light teal
 $neutral-0: #FFFFFF;  // light / backgrounds
 $neutral-1: #F5F5F5;  // eggshell / subtle sections
 $neutral-9: #121212;  // near-black text
 
 // ── Typography ──────────────────────────────────
-$font-primary:    Arial, sans-serif;
+$font-primary:    "Helvetica Neue", Arial, sans-serif;
 $font-secondary:  Georgia, serif;
 $font-body:       $font-primary;
 

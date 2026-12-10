@@ -1,0 +1,4 @@
+---
+title: "Page not found"
+---
+Sorry, that page doesn't exist. [Go back to the home page](index.qmd) or explore my [Marketing Analytics projects](marketing-analytics.qmd).
