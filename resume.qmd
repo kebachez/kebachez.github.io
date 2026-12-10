@@ -15,7 +15,7 @@ rmarkdown::render(
 ```
 
 ::: {.callout-note appearance="simple"}
-📄 **[Download my résumé (PDF)](resume/Resume.pdf){download="Kevin-Bachez-Resume.pdf"}** · ✉️ [kevinb.03@outlook.com](mailto:kevinb.03@outlook.com) · [LinkedIn](www.linkedin.com/in/kevin-bachez)
+📄 **[Download my résumé (PDF)](resume/Resume.pdf){download="Kevin-Bachez-Resume.pdf"}** · ✉️ [kevinb.03@outlook.com](mailto:kevinb.03@outlook.com) · [LinkedIn](https://www.linkedin.com/in/kevin-bachez)
 :::
 
 # Professional Summary

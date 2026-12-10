@@ -17,7 +17,6 @@ format:
     chalkboard: true
     menu: true
     hash-type: number
-    include-in-header: includes/ga4.html
     # logo: images/wellness-ranch-logo.png
     title-slide-attributes:
       data-background-color: "#23402A"
